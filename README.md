@@ -1,5 +1,5 @@
 # 👩🏽‍💻 About Me:
-Hi, It's Zeynep! Welcome to my github account<br>I'm currently working on a computer vision project and docker systems.
+Hi, It's Zeynep! Welcome to my github profile<br>I'm currently working on a computer vision project and docker systems.
 
 
 ## 🌐 Socials:
